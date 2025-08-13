@@ -8,15 +8,15 @@ const arqueiro = new Class("Legolas", "Arqueiro", 120)
 
 
 console.log("====================================================")
-mago.ataque()
+mago.ataque(100)
 mago.mostrarInfo()
 
 console.log("====================================================")
 
-guerreiro.ataque()
+guerreiro.ataque(50)
 guerreiro.mostrarInfo()
 
 console.log("====================================================") 
 
-arqueiro.ataque()
+arqueiro.ataque(-1)
 arqueiro.mostrarInfo()

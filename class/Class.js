@@ -1,18 +1,23 @@
 class Class {
+    #pontosDeVida
     constructor(nome, classe, pontosDeVida) {
         this.nome = nome
         this.classe = classe
-        this._pontosDeVida = pontosDeVida
+        this.#pontosDeVida = pontosDeVida
     }
     mostrarInfo() {
         console.log(`
             Nome: ${this.nome}, ⚡
             Classe: ${this.classe}, ⚔️
-            Pontos de Vida: ${this._pontosDeVida} ❤️
+            Pontos de Vida: ${this.#pontosDeVida} ❤️
         `)
     }
-    ataque() {
-        console.log(`${this.nome} ataca com um força monstruosa!`)
+    ataque(ataque) {
+        if (ataque > 0) {
+            console.log(`${this.nome} ataca com sua arma! e causa ${ataque} de dano!`)
+        } else {
+            console.log(`${this.nome} não consegue atacar, pois o ataque é inválido!`)
+        }
     }
 }
 module.exports = Class
